@@ -1,0 +1,13 @@
+torch
+torchvision
+timm
+h5py
+numpy
+pillow
+opencv-python
+scipy
+matplotlib
+PyQt6
+pyserial
+pyyaml
+pytest

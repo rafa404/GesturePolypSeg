@@ -1,0 +1,16 @@
+model_path: "models/swin_v2_best_for_webapp.h5"
+encoder_name: "swinv2_base_window16_256"
+img_size: 256
+threshold: 0.50
+min_polyp_area_ratio: 0.002
+overlay_alpha: 0.45
+# Optional Arduino PAJ7620U2 serial gestures. Close Arduino IDE Serial Monitor before running the app.
+arduino_serial_enabled: true
+arduino_serial_port: "COM4"
+serial_baudrate: 115200
+serial_timeout: 0.1
+gesture_debounce_ms: 500
+app_title: "Gesture-Controlled Polyp Detection"
+default_dataset_image_dirs:
+  - "sample_images/demo_images"
+default_dataset_mask_dirs: []
