@@ -303,7 +303,7 @@ CPU inference slow:
 ```bibtex
 @article{gesturepolypseg2026,
   title={GesturePolypSeg: A Hand-Gesture-Controlled Interface for Uncertainty-Aware Polyp Segmentation},
-  author={Your Name},
+  author={M.M. Golam Hafiz},
   year={2026}
 }
 ```
